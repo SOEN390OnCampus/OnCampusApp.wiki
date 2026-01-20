@@ -7,7 +7,8 @@
 **Time:** 6:00 PM  
 **Location:** Online (Discord)
 
-###Goal: Kick-off & Sprint 1 Task Allocation
+### Goal of the meeting: 
+**Kick-off & Sprint 1 Task Allocation**
 
 ### Attendance
 **Present Members (11):**
