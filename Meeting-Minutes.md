@@ -11,18 +11,7 @@
 **Kick-off & Sprint 1 Task Allocation**
 
 ### Attendance
-**Present Members (11):**
-* Aninnda Kumar Datta
-* Mehrad Mostaan
-* Aymen Mefti
-* Jeremie Guerchon
-* Parsa Darbani
-* Curtis Moxebo
-* Jidapa Laopikanon
-* Nesrine Larbi
-* Ariel Kegeles
-* Minh Huy Tran
-* Youssef Marzouk
+**Present Members (11):** Aninnda Kumar Datta, Mehrad Mostaan, Aymen Mefti, Jeremie Guerchon, Parsa Darbani, Curtis Moxebo, Jidapa Laopikanon, Nesrine Larbi, Ariel Kegeles, Minh Huy Tran, Youssef Marzouk
 
 ### Agenda & Objectives
 * Team introductions and ice-breaking.
