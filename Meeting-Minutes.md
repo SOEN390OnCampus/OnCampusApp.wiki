@@ -1,4 +1,4 @@
-# Meeting Minutes - OnCampusApp
+* Meeting Minutes - OnCampusApp
 
 ---
 
