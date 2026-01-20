@@ -1,4 +1,4 @@
-***Meeting Minutes - OnCampusApp***
+__Meeting Minutes - OnCampusApp__
 
 ---
 
