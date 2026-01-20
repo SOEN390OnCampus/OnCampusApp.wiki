@@ -2,23 +2,23 @@
 
 ---
 
-## Meeting #1: 
+# Meeting #1: 
 **Date:** Saturday, January 17, 2026  
 **Time:** 6:00 PM  
 **Location:** Online (Discord)
 
-### Goal
+## Goal
 **Kick-off & Sprint 1 Task Allocation**
 
-### Attendance
+## Attendance
 **Present Members (11):** Aninnda Kumar Datta, Mehrad Mostaan, Aymen Mefti, Jeremie Guerchon, Parsa Darbani, Curtis Moxebo, Jidapa Laopikanon, Nesrine Larbi, Ariel Kegeles, Minh Huy Tran, Youssef Marzouk
 
-### Agenda & Objectives
+## Agenda & Objectives
 * Team introductions and ice-breaking.
 * Overview of Sprint 1 (Release 1) requirements.
 * Definition of expectations and role assignments.
 
-### Discussion & Task Assignments
+## Discussion & Task Assignments
 The team reviewed the project requirements and divided the tasks for Sprint 1 as follows:
 
 | Task Description | Assigned Members |
@@ -33,7 +33,7 @@ The team reviewed the project requirements and divided the tasks for Sprint 1 as
 | **Review:** Conduct Sprint 1 Retrospective and meet with Product Owner. | Jeremie |
 | **Documentation:** Maintain README and Meeting Minutes. | Curtis |
 
-### Next Meeting
+## Next Meeting
 * **Date:** Saturday, January 24, 2026
 * **Time:** 6:00 PM
 * **Location:** Online (Discord)
