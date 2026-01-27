@@ -34,8 +34,8 @@ The team reviewed the project requirements and divided the tasks for Sprint 1 as
 | **Documentation:** Maintain README and Meeting Minutes. | Curtis |
 
 ### Next Meeting
-* **Date:** Saturday, January 24, 2026
-* **Time:** 6:00 PM
+* **Date:** Tuesday, January 27, 2026
+* **Time:** 4:00 PM
 * **Location:** Online (Discord)
 
 ---
