@@ -35,7 +35,7 @@ The team reviewed the project requirements and divided the tasks for Sprint 1 as
 
 ### Next Meeting
 * **Date:** Tuesday, January 27, 2026
-* **Time:** 4:00 PM
+* **Time:** 3:30-5:00 PM
 * **Location:** Online (Discord)
 
 ---
