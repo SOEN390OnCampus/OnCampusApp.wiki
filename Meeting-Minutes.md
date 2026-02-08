@@ -47,7 +47,7 @@ The team reviewed the project requirements and divided the tasks for Sprint 1 as
 **Location:** Online (Discord)
 
 ### Goal
-**Sprint 2 Poker planning And Task Allocation**
+**Sprint 2 Poker Planning And Task Allocation**
 
 ### Attendance
 **Present Members (11):** Aninnda Kumar Datta, Mehrad Mostaan, Aymen Mefti, Jeremie Guerchon, Parsa Darbani, Curtis Moxebo, Jidapa Laopikanon, Nesrine Larbi, Ariel Kegeles, Minh Huy Tran, Youssef Marzouk
