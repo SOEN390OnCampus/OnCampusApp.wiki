@@ -66,7 +66,7 @@ The team reviewed the different stories to be implemented for sprint 2, conducte
 | [US-1.2](https://github.com/SOEN390OnCampus/OnCampusApp/issues/3) | 5 | Aninnda & Aymen |
 | [US-1.3](https://github.com/SOEN390OnCampus/OnCampusApp/issues/4) | 2 | Curtis & Parsa |
 | [US-1.4](https://github.com/SOEN390OnCampus/OnCampusApp/issues/5) | 5 | Ariel & Jidapa |
-| [US-1.5](https://github.com/SOEN390OnCampus/OnCampusApp/issues/6) | 6 | Huy. Nesrine, Mehrad |
+| [US-1.5](https://github.com/SOEN390OnCampus/OnCampusApp/issues/7) | 6 | Huy. Nesrine, Mehrad |
 
 
 ### Next Meeting
