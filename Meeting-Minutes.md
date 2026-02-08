@@ -47,33 +47,26 @@ The team reviewed the project requirements and divided the tasks for Sprint 1 as
 **Location:** Online (Discord)
 
 ### Goal
-**Kick-off & Sprint 1 Task Allocation**
+**Sprint 2 Poker planning And Task Allocation**
 
 ### Attendance
 **Present Members (11):** Aninnda Kumar Datta, Mehrad Mostaan, Aymen Mefti, Jeremie Guerchon, Parsa Darbani, Curtis Moxebo, Jidapa Laopikanon, Nesrine Larbi, Ariel Kegeles, Minh Huy Tran, Youssef Marzouk
 
 ### Agenda & Objectives
-* Team introductions and ice-breaking.
-* Overview of Sprint 1 (Release 1) requirements.
-* Definition of expectations and role assignments.
+* Retrospective of product owner's comments.
+* Overview of Sprint 2 (Release 1) requirements.
+* Sprint 2 poker planning and task assignation.
 
 ### Discussion & Task Assignments
-The team reviewed the project requirements and divided the tasks for Sprint 1 as follows:
+The team reviewed the different stories to be implemented for sprint 2, conducted a poker planning in order to assign story points to each story and equally assign the stories as follows:
 
-| Task Description | Assigned Members |
-| :--- | :--- |
-| **Infrastructure:** Setup GitHub repository and `.yml` scripts for workflows. | Aninnda |
-| **Wiki Management:** Organize GitHub Wiki according to SOEN390 templates. | Jidapa & Aninnda |
-| **Backlog:** Create project backlog, user stories, and acceptance criteria. | Huy, Aymen, Youssef, Ariel |
-| **UX Research:** Define personas and accessibility requirements (Disability/Marginalized groups). | Parsa & Jidapa |
-| **Design:** Create UI mockups for Sprint 2 and gather PO feedback. | Jeremie, Aninnda, Aymen |
-| **Architecture:** Document domain model, component diagrams, and library pros/cons. | Mehrad, Nesrine |
-| **Future Planning:** Plan Sprint 2 in GitHub Projects. | Youssef, Ariel, Huy, Aymen |
-| **Review:** Conduct Sprint 1 Retrospective and meet with Product Owner. | Jeremie |
-| **Documentation:** Maintain README and Meeting Minutes. | Curtis |
+| User Stories | Story Points | Assigned Members |
+| :--- | :--- | :--- |
+| **Infrastructure:** Setup GitHub repository and `.yml` scripts for workflows. | Aninnda | Test |
+
 
 ### Next Meeting
-* **Date:** Tuesday, January 27, 2026
+* **Date:** Friday, February 13, 2026
 * **Time:** 3:30-5:00 PM
 * **Location:** Online (Discord)
 
