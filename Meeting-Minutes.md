@@ -53,7 +53,7 @@ The team reviewed the project requirements and divided the tasks for Sprint 1 as
 **Present Members (11):** Aninnda Kumar Datta, Mehrad Mostaan, Aymen Mefti, Jeremie Guerchon, Parsa Darbani, Curtis Moxebo, Jidapa Laopikanon, Nesrine Larbi, Ariel Kegeles, Minh Huy Tran, Youssef Marzouk
 
 ### Agenda & Objectives
-* Retrospective of product owner's comments.
+* Review of the product owner's comments.
 * Overview of Sprint 2 (Release 1) requirements.
 * Sprint 2 poker planning and task assignation.
 
