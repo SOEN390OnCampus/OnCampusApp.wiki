@@ -6,5 +6,5 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 
 ## US-1.3: (Campus Switching)
 - Description: Verifies that the campus toggle button correctly updates its text and moves the map camera between SGW and Loyola coordinates.
-- links to [US-1.3](https://github.com/SOEN390OnCampus/OnCampusApp/issues/4) 
+- links to [US-1.3](https://github.com/SOEN390OnCampus/OnCampusApp/issues/45) 
 ![US-1.3 Demo](gifs/US-1.3.gif)
