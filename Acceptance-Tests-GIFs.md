@@ -3,8 +3,16 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 ## Table of Contents
 
 - [US-1.3 – Campus Switching](#us-13-campus-switching)
+- [US-1.5 – Show additional informations for each building](#us-15-show-additional-information-for-each-building)
 
 ## US-1.3: (Campus Switching)
 - Description: Verifies that the campus toggle button correctly updates its text and moves the map camera between SGW and Loyola coordinates.
 - links to [AT-1.1](https://github.com/SOEN390OnCampus/OnCampusApp/issues/45), [AT-1.2](https://github.com/SOEN390OnCampus/OnCampusApp/issues/46) and [AT-1.3](https://github.com/SOEN390OnCampus/OnCampusApp/issues/47)
 ![US-1.3 Demo](gifs/US-1.3.gif)
+
+
+## US-1.5: (Show additional information for each building)
+- Description: Verifies that Concordia buildings has a detail button that when clicked on will display a pop-up with additional information of that building.
+- links to [AT-1.5](https://github.com/SOEN390OnCampus/OnCampusApp/issues/53)
+
+![US-1.5 Demo](https://github.com/user-attachments/assets/3444ddbc-f49f-4b43-862c-4bb8ceaff2bb)
