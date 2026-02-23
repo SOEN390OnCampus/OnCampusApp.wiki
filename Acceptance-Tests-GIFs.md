@@ -4,6 +4,7 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 
 - [US-1.3 – Campus Switching](#us-13-campus-switching)
 - [US-1.5 – Show additional informations for each building](#us-15-show-additional-information-for-each-building)
+- [US-2.5 – Show additional informations for each building](#us-25-outdoor-direction-support-different-transportation-method)
 
 ## US-1.3: (Campus Switching)
 - Description: Verifies that the campus toggle button correctly updates its text and moves the map camera between SGW and Loyola coordinates.
@@ -16,3 +17,12 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 - links to [AT-1.5](https://github.com/SOEN390OnCampus/OnCampusApp/issues/53)
 
 ![US-1.5 Demo](https://github.com/user-attachments/assets/3444ddbc-f49f-4b43-862c-4bb8ceaff2bb)
+
+
+
+## US-2.5: (Outdoor direction support different transportation method)
+- Description: Verifies that direction searching support routes for walking, driving, and public transit
+- links to [AT-2.5](https://github.com/SOEN390OnCampus/OnCampusApp/issues/58)
+
+![US-2.5 Demo](https://github.com/user-attachments/assets/2d962c72-7ff7-42fc-a2c6-efbc2bdf2ce8)
+
