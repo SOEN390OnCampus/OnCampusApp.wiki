@@ -6,6 +6,7 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 - [US-1.5 – Show additional informations for each building](#us-15-show-additional-information-for-each-building)
 - [US-2.2 - Be able to have the building I am currently located as the start](#us-22-be-able-to-have-the-building-i-am-currently-located-as-the-start)
 - [US-2.5 – Show additional informations for each building](#us-25-outdoor-direction-support-different-transportation-method)
+- [US-2.6 – Show commuting between campus using a shuttle bus](#us-26-Support for the Concordia Shuttle Service)
 
 ## US-1.3: (Campus Switching)
 - Description: Verifies that the campus toggle button correctly updates its text and moves the map camera between SGW and Loyola coordinates.
