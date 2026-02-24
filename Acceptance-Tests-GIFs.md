@@ -4,13 +4,14 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 
 - [US-1.3 – Campus Switching](#us-13-campus-switching)
 - [US-1.5 – Show additional informations for each building](#us-15-show-additional-information-for-each-building)
+- [US-2.2 - Be able to have the building I am currently located as the start](#us-22-be-able-to-have-the-building-i-am-currently-located-as-the-start)
 - [US-2.5 – Show additional informations for each building](#us-25-outdoor-direction-support-different-transportation-method)
 
 ## US-1.3: (Campus Switching)
 - Description: Verifies that the campus toggle button correctly updates its text and moves the map camera between SGW and Loyola coordinates.
 - links to [AT-1.1](https://github.com/SOEN390OnCampus/OnCampusApp/issues/45), [AT-1.2](https://github.com/SOEN390OnCampus/OnCampusApp/issues/46) and [AT-1.3](https://github.com/SOEN390OnCampus/OnCampusApp/issues/47)
-![US-1.3 Demo](gifs/US-1.3.gif)
 
+![US-1.3 Demo](https://github.com/user-attachments/assets/bcade9cc-d3ce-4c8f-9680-6b2a3b6a2a66)
 
 ## US-1.5: (Show additional information for each building)
 - Description: Verifies that Concordia buildings has a detail button that when clicked on will display a pop-up with additional information of that building.
@@ -18,7 +19,11 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 
 ![US-1.5 Demo](https://github.com/user-attachments/assets/3444ddbc-f49f-4b43-862c-4bb8ceaff2bb)
 
+## US-2.2: (Be able to have the building I am currently located as the start)
+- Description: Verifies that the building I'm currently located in automatically sets as the starting destination when opening the search bar.
+- links to [AT-2.2](https://github.com/SOEN390OnCampus/OnCampusApp/issues/55)
 
+![US-2.2 Demo](https://github.com/user-attachments/assets/375f9c50-4aea-467b-9213-b2b7127db1d4)
 
 ## US-2.5: (Outdoor direction support different transportation method)
 - Description: Verifies that direction searching support routes for walking, driving, and public transit
