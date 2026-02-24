@@ -9,6 +9,7 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 
 ## US-1.3: (Campus Switching)
 - Description: Verifies that the campus toggle button correctly updates its text and moves the map camera between SGW and Loyola coordinates.
+- Note: covers US-1.1 and US-1.2 with it.
 - links to [AT-1.1](https://github.com/SOEN390OnCampus/OnCampusApp/issues/45), [AT-1.2](https://github.com/SOEN390OnCampus/OnCampusApp/issues/46) and [AT-1.3](https://github.com/SOEN390OnCampus/OnCampusApp/issues/47)
 
 ![US-1.3 Demo](https://github.com/user-attachments/assets/bcade9cc-d3ce-4c8f-9680-6b2a3b6a2a66)
@@ -27,7 +28,12 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 
 ## US-2.5: (Outdoor direction support different transportation method)
 - Description: Verifies that direction searching support routes for walking, driving, and public transit
+- Note: Covers US-2.3 and US-2.4 with it.
 - links to [AT-2.5](https://github.com/SOEN390OnCampus/OnCampusApp/issues/58)
 
 ![US-2.5 Demo](https://github.com/user-attachments/assets/2d962c72-7ff7-42fc-a2c6-efbc2bdf2ce8)
+
+- Description: Verifies how direction searching handles wrong input and that it doesn't crash 
+
+![US-2 3_to_2 5](https://github.com/user-attachments/assets/7be04b35-dbcf-4bea-8f05-ffde7302282c)
 
