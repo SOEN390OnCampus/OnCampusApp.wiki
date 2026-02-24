@@ -40,5 +40,5 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 ## US-2.6: (Support for the Concordia Shuttle Service)
 
 - Description: Verifies that users can view and use the Concordia shuttle service when commuting between SGW and Loyola campuses.
-![Screen_recording_20260224_142524-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/c7676bd1-1ed8-48b0-87fd-034e81d4552d)
+
 
