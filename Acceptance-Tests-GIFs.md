@@ -20,6 +20,13 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 - links to [AT-1.5](https://github.com/SOEN390OnCampus/OnCampusApp/issues/53)
 
 ![US-1.5 Demo](https://github.com/user-attachments/assets/b87a7f65-28e4-4467-9811-fac0c822a5c7)
+
+## US-2.1: (Be able to have the building I am currently located as the start)
+- Description: Select a start and destination addresse either by searching or by clicking on the campus building
+- links to [AT-2.1](https://github.com/SOEN390OnCampus/OnCampusApp/issues/54)
+
+![US-2.1 Demo](gifs/US-2.1.gif)
+
 ## US-2.2: (Be able to have the building I am currently located as the start)
 - Description: Verifies that the building I'm currently located in automatically sets as the starting destination when opening the search bar.
 - links to [AT-2.2](https://github.com/SOEN390OnCampus/OnCampusApp/issues/55)
