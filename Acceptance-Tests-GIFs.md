@@ -19,7 +19,7 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 - Description: Verifies that Concordia buildings has a detail button that when clicked on will display a pop-up with additional information of that building.
 - links to [AT-1.5](https://github.com/SOEN390OnCampus/OnCampusApp/issues/53)
 
-![US-1.5 Demo](https://github.com/user-attachments/assets/b87a7f65-28e4-4467-9811-fac0c822a5c7)
+![US-1.5 Demo](https://github.com/user-attachments/assets/1c921e8f-fdca-46f6-8931-e3c8b73465bb)
 
 ## US-2.1: (Be able to have the building I am currently located as the start)
 - Description: Select a start and destination addresse either by searching or by clicking on the campus building
