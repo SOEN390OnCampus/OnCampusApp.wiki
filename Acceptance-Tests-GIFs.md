@@ -7,6 +7,7 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 - [US-2.2 - Be able to have the building I am currently located as the start](#us-22-be-able-to-have-the-building-i-am-currently-located-as-the-start)
 - [US-2.5 – Show additional informations for each building](#us-25-outdoor-direction-support-different-transportation-method)
 - [US-2.6 – Support for the Concordia Shuttle Service](#us-26-support-for-the-concordia-shuttle-service)
+- [US-3.1 - Connect to my Google Calendar](#us-31-connect-to-my-google-calendar)
 
 ## US-1.3: (Campus Switching)
 - Description: Verifies that the campus toggle button correctly updates its text and moves the map camera between SGW and Loyola coordinates.
@@ -48,6 +49,13 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 
 - Description: Verifies that users can view and use the Concordia shuttle service when commuting between SGW and Loyola campuses.
 ![US-2.6 Demo](https://github.com/user-attachments/assets/c983897c-2a44-4de2-9d13-8b033557cd5a)
+
+## US-3.1: (Connect to my Google Calendar)
+
+- Description: Given the user has already authenticated with their Google Account and the user is on the Profile page when the user taps the "Sync Calendar" button then the app prompts the user to grant access to their Calendar and upon granting access, the app syncs the calendar data.
+![US-3.1 Demo](https://github.com/user-attachments/assets/a2c76ac7-3b73-446f-8339-63d8a572f66f)
+
+
 
 
 
