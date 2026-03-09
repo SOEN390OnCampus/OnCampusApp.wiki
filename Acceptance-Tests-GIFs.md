@@ -59,3 +59,12 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 
 - Description: The user should be able to select among multiple calendars from Google Calendar, so that he can keep track of schedules within the app
 ![US-3.2 Demo](gifs/US-3.2.gif)
+
+## US-3.3: (Get a notification and an alert for classes that are about to start)
+
+- Description: Verifies that the app successfully sends a pop-up notification to the phone right before a scheduled class starts.
+![US-3.3 Demo Notification](https://github.com/user-attachments/assets/d30865ed-9a37-42bd-a95d-ae56be7f226f)
+
+- Description: Verifies that a banner appears inside the app to show your next class details and a live countdown timer.
+![US-3.3 Demo Alert](https://github.com/user-attachments/assets/fa032d20-d9b9-45b8-a3dd-1ba67ce4e79f)
+
