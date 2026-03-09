@@ -60,7 +60,3 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 - Description: The user should be able to select among multiple calendars from Google Calendar, so that he can keep track of schedules within the app
 ![US-3.2 Demo](gifs/US-3.2.gif)
 
-
-
-
-
