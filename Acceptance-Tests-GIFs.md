@@ -8,6 +8,7 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 - [US-2.5 – Show additional informations for each building](#us-25-outdoor-direction-support-different-transportation-method)
 - [US-2.6 – Support for the Concordia Shuttle Service](#us-26-support-for-the-concordia-shuttle-service)
 - [US-3.1 - Connect to my Google Calendar](#us-31-connect-to-my-google-calendar)
+- [US-3.3 - Get a notification and an alert for classes that are about to start](#us-33-get-a-notification-and-an-alert-for-classes-that-are-about-to-start)
 
 ## US-1.3: (Campus Switching)
 - Description: Verifies that the campus toggle button correctly updates its text and moves the map camera between SGW and Loyola coordinates.
