@@ -44,7 +44,7 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 
 - Description: Verifies how direction searching handles wrong input and that it doesn't crash 
 
-![US-2 3_to_2 5](https://github.com/user-attachments/assets/7be04b35-dbcf-4bea-8f05-ffde7302282c)
+![US-2 3_to_2 5](https://github.com/user-attachments/assets/2dada045-7cd3-4b06-ae37-5a5acfed3a32)
 
 ## US-2.6: (Support for the Concordia Shuttle Service)
 
