@@ -1,0 +1,61 @@
+This page presents end-to-end tests for each user story, showcased as GIFs and linked to their corresponding Acceptance Test issues (AT-#), where the Product Owner reviews and approves or rejects them.
+
+## Table of Contents
+
+- [US-1.3 – Campus Switching](#us-13-campus-switching)
+- [US-1.5 – Show additional informations for each building](#us-15-show-additional-information-for-each-building)
+- [US-2.2 - Be able to have the building I am currently located as the start](#us-22-be-able-to-have-the-building-i-am-currently-located-as-the-start)
+- [US-2.5 – Show additional informations for each building](#us-25-outdoor-direction-support-different-transportation-method)
+- [US-2.6 – Support for the Concordia Shuttle Service](#us-26-support-for-the-concordia-shuttle-service)
+- [US-3.1 - Connect to my Google Calendar](#us-31-connect-to-my-google-calendar)
+
+## US-1.3: (Campus Switching)
+- Description: Verifies that the campus toggle button correctly updates its text and moves the map camera between SGW and Loyola coordinates.
+- Note: covers US-1.1 and US-1.2 with it.
+- links to [AT-1.1](https://github.com/SOEN390OnCampus/OnCampusApp/issues/45), [AT-1.2](https://github.com/SOEN390OnCampus/OnCampusApp/issues/46) and [AT-1.3](https://github.com/SOEN390OnCampus/OnCampusApp/issues/47)
+
+![US-1.3 Demo](https://github.com/user-attachments/assets/bcade9cc-d3ce-4c8f-9680-6b2a3b6a2a66)
+
+## US-1.5: (Show additional information for each building)
+- Description: Verifies that Concordia buildings has a detail button that when clicked on will display a pop-up with additional information of that building.
+- links to [AT-1.5](https://github.com/SOEN390OnCampus/OnCampusApp/issues/53)
+
+![US-1.5 Demo](https://github.com/user-attachments/assets/1c921e8f-fdca-46f6-8931-e3c8b73465bb)
+
+## US-2.1: (Be able to have the building I am currently located as the start)
+- Description: Select a start and destination addresse either by searching or by clicking on the campus building
+- links to [AT-2.1](https://github.com/SOEN390OnCampus/OnCampusApp/issues/54)
+
+![US-2.1 Demo](gifs/US-2.1.gif)
+
+## US-2.2: (Be able to have the building I am currently located as the start)
+- Description: Verifies that the building I'm currently located in automatically sets as the starting destination when opening the search bar.
+- links to [AT-2.2](https://github.com/SOEN390OnCampus/OnCampusApp/issues/55)
+
+![US-2.2 Demo](https://github.com/user-attachments/assets/375f9c50-4aea-467b-9213-b2b7127db1d4)
+
+## US-2.5: (Outdoor direction support different transportation method)
+- Description: Verifies that direction searching support routes for walking, driving, and public transit
+- Note: Covers US-2.3 and US-2.4 with it.
+- links to [AT-2.5](https://github.com/SOEN390OnCampus/OnCampusApp/issues/58)
+
+![US-2.5 Demo](https://github.com/user-attachments/assets/3dbe7707-cf2d-4d37-9d9d-9d5517a6cc0f)
+
+- Description: Verifies how direction searching handles wrong input and that it doesn't crash 
+
+![US-2 3_to_2 5](https://github.com/user-attachments/assets/7be04b35-dbcf-4bea-8f05-ffde7302282c)
+
+## US-2.6: (Support for the Concordia Shuttle Service)
+
+- Description: Verifies that users can view and use the Concordia shuttle service when commuting between SGW and Loyola campuses.
+![US-2.6 Demo](https://github.com/user-attachments/assets/c983897c-2a44-4de2-9d13-8b033557cd5a)
+
+## US-3.1: (Connect to my Google Calendar)
+
+- Description: Given the user has already authenticated with their Google Account and the user is on the Profile page when the user taps the "Sync Calendar" button then the app prompts the user to grant access to their Calendar and upon granting access, the app syncs the calendar data.
+![US-3.1 Demo](https://github.com/user-attachments/assets/a2c76ac7-3b73-446f-8339-63d8a572f66f)
+
+## US-3.2: (select among multiple calendars)
+
+- Description: The user should be able to select among multiple calendars from Google Calendar, so that he can keep track of schedules within the app
+![US-3.2 Demo](gifs/US-3.2.gif)
