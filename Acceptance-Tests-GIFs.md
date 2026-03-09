@@ -55,6 +55,10 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 - Description: Given the user has already authenticated with their Google Account and the user is on the Profile page when the user taps the "Sync Calendar" button then the app prompts the user to grant access to their Calendar and upon granting access, the app syncs the calendar data.
 ![US-3.1 Demo](https://github.com/user-attachments/assets/a2c76ac7-3b73-446f-8339-63d8a572f66f)
 
+## US-3.2: (select among multiple calendars)
+
+- Description: The user should be able to select among multiple calendars from Google Calendar, so that he can keep track of schedules within the app
+![US-3.2 Demo](gifs/US-3.2.gif)
 
 
 
