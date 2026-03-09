@@ -40,7 +40,7 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 - Note: Covers US-2.3 and US-2.4 with it.
 - links to [AT-2.5](https://github.com/SOEN390OnCampus/OnCampusApp/issues/58)
 
-![US-2.5 Demo](https://github.com/user-attachments/assets/3dbe7707-cf2d-4d37-9d9d-9d5517a6cc0f)
+![US-2.5 Demo](https://github.com/user-attachments/assets/6d038fed-6622-48a1-871d-6a461f02e30b)
 
 - Description: Verifies how direction searching handles wrong input and that it doesn't crash 
 
