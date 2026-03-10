@@ -8,6 +8,7 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 - [US-2.5 – Show additional informations for each building](#us-25-outdoor-direction-support-different-transportation-method)
 - [US-2.6 – Support for the Concordia Shuttle Service](#us-26-support-for-the-concordia-shuttle-service)
 - [US-3.1 - Connect to my Google Calendar](#us-31-connect-to-my-google-calendar)
+- [US-3.3 - Get a notification and an alert for classes that are about to start](#us-33-get-a-notification-and-an-alert-for-classes-that-are-about-to-start)
 
 ## US-1.3: (Campus Switching)
 - Description: Verifies that the campus toggle button correctly updates its text and moves the map camera between SGW and Loyola coordinates.
@@ -39,7 +40,7 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 - Note: Covers US-2.3 and US-2.4 with it.
 - links to [AT-2.5](https://github.com/SOEN390OnCampus/OnCampusApp/issues/58)
 
-![US-2.5 Demo](https://github.com/user-attachments/assets/3dbe7707-cf2d-4d37-9d9d-9d5517a6cc0f)
+![US-2.5 Demo](https://github.com/user-attachments/assets/6d038fed-6622-48a1-871d-6a461f02e30b)
 
 - Description: Verifies how direction searching handles wrong input and that it doesn't crash 
 
@@ -60,7 +61,11 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 - Description: The user should be able to select among multiple calendars from Google Calendar, so that he can keep track of schedules within the app
 ![US-3.2 Demo](gifs/US-3.2.gif)
 
+## US-3.3: (Get a notification and an alert for classes that are about to start)
 
+- Description: Verifies that the app successfully sends a pop-up notification to the phone right before a scheduled class starts.
+![US-3.3 Demo Notification](https://github.com/user-attachments/assets/d30865ed-9a37-42bd-a95d-ae56be7f226f)
 
-
+- Description: Verifies that a banner appears inside the app to show your next class details and a live countdown timer.
+![US-3.3 Demo Alert](https://github.com/user-attachments/assets/fa032d20-d9b9-45b8-a3dd-1ba67ce4e79f)
 
