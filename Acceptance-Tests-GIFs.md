@@ -8,6 +8,7 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 - [US-2.5 – Show additional informations for each building](#us-25-outdoor-direction-support-different-transportation-method)
 - [US-2.6 – Support for the Concordia Shuttle Service](#us-26-support-for-the-concordia-shuttle-service)
 - [US-3.1 - Connect to my Google Calendar](#us-31-connect-to-my-google-calendar)
+- [US-3.2 - Select among multiple calendars](#us-32-select-among-multiple-calendars)
 - [US-3.3 - Get a notification and an alert for classes that are about to start](#us-33-get-a-notification-and-an-alert-for-classes-that-are-about-to-start)
 
 ## US-1.3: (Campus Switching)
@@ -56,7 +57,7 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 - Description: Given the user has already authenticated with their Google Account and the user is on the Profile page when the user taps the "Sync Calendar" button then the app prompts the user to grant access to their Calendar and upon granting access, the app syncs the calendar data.
 ![US-3.1 Demo](https://github.com/user-attachments/assets/a2c76ac7-3b73-446f-8339-63d8a572f66f)
 
-## US-3.2: (select among multiple calendars)
+## US-3.2: (Select among multiple calendars)
 
 - Description: The user should be able to select among multiple calendars from Google Calendar, so that he can keep track of schedules within the app
 ![US-3.2 Demo](gifs/US-3.2.gif)
