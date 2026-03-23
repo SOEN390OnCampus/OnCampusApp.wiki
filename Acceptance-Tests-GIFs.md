@@ -10,6 +10,7 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 - [US-3.1 - Connect to my Google Calendar](#us-31-connect-to-my-google-calendar)
 - [US-3.2 - Select among multiple calendars](#us-32-select-among-multiple-calendars)
 - [US-3.3 - Get a notification and an alert for classes that are about to start](#us-33-get-a-notification-and-an-alert-for-classes-that-are-about-to-start)
+- [US-4.1 - Be able to locate rooms start or destination points in the Indoor maps for a specific Floor](#us-41-be-able-to-locate-rooms-start-or-destination-points-in-the-indoor-maps-for-a-specific-floor)
 - [US-4.2 - Show the shortest path directions from specific location to chosen location](#us-42-show-the-shortest-path-directions-from-specific-location-to-chosen-location)
 - [US-4.5 - Be able to show directions between rooms in different floors](#us-45-be-able-to-show-directions-between-rooms-in-different-floors)
 
@@ -71,6 +72,16 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 
 - Description: Verifies that a banner appears inside the app to show your next class details and a live countdown timer.
 ![US-3.3 Demo Alert](https://github.com/user-attachments/assets/fa032d20-d9b9-45b8-a3dd-1ba67ce4e79f)
+
+## US-4.1: Be able to locate rooms (start or destination points) in the Indoor maps for a specific Floor 
+- Description: Accesses the indoor map navigation page and searches for a specific room and adds a pin to it. Also contains points of interests (POIs) such as bathrooms, escalators, stairs, elevators and exit rooms.
+- Note: Covers US-4.1 and 4.4
+
+**Indoor Map Navigation page with POIs**
+![us41 and 44](https://github.com/user-attachments/assets/d2150c26-a959-4714-b943-ae977b44b233)
+
+**Search function**
+![us41 v2](https://github.com/user-attachments/assets/91203c86-1f9b-43c3-811c-cc76f83f4784)
 
 
 ## US-4.2: Show the shortest path directions from specific location to chosen location
