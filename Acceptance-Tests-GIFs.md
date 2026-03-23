@@ -10,6 +10,8 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 - [US-3.1 - Connect to my Google Calendar](#us-31-connect-to-my-google-calendar)
 - [US-3.2 - Select among multiple calendars](#us-32-select-among-multiple-calendars)
 - [US-3.3 - Get a notification and an alert for classes that are about to start](#us-33-get-a-notification-and-an-alert-for-classes-that-are-about-to-start)
+- [US-4.2 - Show the shortest path directions from specific location to chosen location](#us-42-show-the-shortest-path-directions-from-specific-location-to-chosen-location)
+- [US-4.5 - Be able to show directions between rooms in different floors](#us-45-be-able-to-show-directions-between-rooms-in-different-floors)
 
 ## US-1.3: (Campus Switching)
 - Description: Verifies that the campus toggle button correctly updates its text and moves the map camera between SGW and Loyola coordinates.
