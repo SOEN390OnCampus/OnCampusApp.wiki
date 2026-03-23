@@ -70,3 +70,11 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 - Description: Verifies that a banner appears inside the app to show your next class details and a live countdown timer.
 ![US-3.3 Demo Alert](https://github.com/user-attachments/assets/fa032d20-d9b9-45b8-a3dd-1ba67ce4e79f)
 
+
+## US-4.2: Show the shortest path directions from specific location to chosen location
+- Description: User selects start room. User selects destination room. User confirms. App calculates shortest path. Path is drawn on indoor map.
+
+https://github.com/user-attachments/assets/f2bd84f4-e584-4f92-96d8-2a17988dca4c
+
+
+
