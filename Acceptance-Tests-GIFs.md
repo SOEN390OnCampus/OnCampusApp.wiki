@@ -79,7 +79,8 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 - Note: Covers US-4.1 and 4.4
 
 **Indoor Map Navigation page with POIs**
-![us41 and 44](https://github.com/user-attachments/assets/d2150c26-a959-4714-b943-ae977b44b233)
+![us41 and 44](https://github.com/user-attachments/assets/d336db79-4398-4378-83b0-4e67dd557356)
+
 
 **Search function**
 ![us41 v2](https://github.com/user-attachments/assets/91203c86-1f9b-43c3-811c-cc76f83f4784)
