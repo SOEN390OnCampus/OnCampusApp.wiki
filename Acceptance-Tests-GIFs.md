@@ -76,5 +76,11 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 
 https://github.com/user-attachments/assets/f2bd84f4-e584-4f92-96d8-2a17988dca4c
 
+## US-4.5: Be able to show directions between rooms in different floors
+- Description: User selects room on Floor 2 and 5. App calculates path. Elevator/stairs are indicated. Route displays full multi-floor path.
+
+https://github.com/user-attachments/assets/8065869e-97ff-4817-b7c0-2926709b9c31
+
+
 
 
