@@ -10,7 +10,7 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 - [US-3.1 - Connect to my Google Calendar](#us-31-connect-to-my-google-calendar)
 - [US-3.2 - Select among multiple calendars](#us-32-select-among-multiple-calendars)
 - [US-3.3 - Get a notification and an alert for classes that are about to start](#us-33-get-a-notification-and-an-alert-for-classes-that-are-about-to-start)
-- [US-3.4 - Generate directions to class from pop-up notification] 
+- [US-3.4 - Generate directions to class from pop-up notification]
 - [US-4.1 - Be able to locate rooms start or destination points in the Indoor maps for a specific Floor](#us-41-be-able-to-locate-rooms-start-or-destination-points-in-the-indoor-maps-for-a-specific-floor)
 - [US-4.2 - Show the shortest path directions from specific location to chosen location](#us-42-show-the-shortest-path-directions-from-specific-location-to-chosen-location)
 - [US-4.4 - Highlight indoor points of interest (washrooms, water fountains, stairs, elevators)](#us-41-be-able-to-locate-rooms-start-or-destination-points-in-the-indoor-maps-for-a-specific-floor)
@@ -77,7 +77,7 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 
 ## US-3.4: (Generate directions to class from a pop-up notification)
 
-- Description: Verifies that the app successfully generates directions to the building where the classroom is located in from a pop-up notification to the phone.
+- Description: Verifies that the app successfully generates directions to the building where the classroom is located in from a pop-up notification to the phone.  
 ![US-3.4 Demo Directions from Notification](https://github.com/user-attachments/assets/3fa42427-2715-40cf-99c0-2df563479162)
 
 ## US-4.1: Be able to locate rooms (start or destination points) in the Indoor maps for a specific Floor 
