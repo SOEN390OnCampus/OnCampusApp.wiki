@@ -77,11 +77,8 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 
 ## US-3.4: (Generate directions to class from a pop up notification)
 
-- Description: Verifies that the app successfully generates directions from the user's current position to the building where the classroom is located in from a pop-up notification.  
-![US-3.4 Demo Directions from current location to next class](https://github.com/user-attachments/assets/3fa42427-2715-40cf-99c0-2df563479162)
-
-- Description: Verifies that the app successfully generates directions from the building of the previous class to the building where the next classroom is located in from a pop-up notification to the phone. 
-![US-3.4 Demo Directions from previous to next class](https://github.com/user-attachments/assets/baac7f67-ca76-4917-9eb8-5ccdcdd82671)
+- Description: Verifies that the app successfully generates directions from the building of the previous class to the building where the next classroom is located in from a pop-up notification to the phone.   
+![US-3.4 Demo Directions from previous to next class](https://github.com/user-attachments/assets/012aa5cc-7bd4-4f3c-bf16-18e450ca0030)
 
 
 ## US-4.1: Be able to locate rooms (start or destination points) in the Indoor maps for a specific Floor 
