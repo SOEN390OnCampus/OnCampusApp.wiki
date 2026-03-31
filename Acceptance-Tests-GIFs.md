@@ -15,6 +15,7 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 - [US-4.2 - Show the shortest path directions from specific location to chosen location](#us-42-show-the-shortest-path-directions-from-specific-location-to-chosen-location)
 - [US-4.4 - Highlight indoor points of interest (washrooms, water fountains, stairs, elevators)](#us-41-be-able-to-locate-rooms-start-or-destination-points-in-the-indoor-maps-for-a-specific-floor)
 - [US-4.5 - Be able to show directions between rooms in different floors](#us-45-be-able-to-show-directions-between-rooms-in-different-floors)
+- [US-4.6: Be able to show directions between rooms in different buildings](#us-46-be-able-to-show-directions-between-rooms-in-different-buildings)
 
 ## US-1.3: (Campus Switching)
 - Description: Verifies that the campus toggle button correctly updates its text and moves the map camera between SGW and Loyola coordinates.
@@ -103,6 +104,10 @@ https://github.com/user-attachments/assets/f2bd84f4-e584-4f92-96d8-2a17988dca4c
 
 https://github.com/user-attachments/assets/8065869e-97ff-4817-b7c0-2926709b9c31
 
+## US-4.6: Be able to show directions between rooms in different buildings
+- Description: User selects a room in Hall building as a starting point and then a room in LB building as a arriving point. App calculates path. Elevator/stairs are indicated. Route displays full cross-building path.
+
+![ezgif-7a3ecf75c20b4102](https://github.com/user-attachments/assets/191f7800-7da5-4b0a-9c80-d916256fdee8)
 
 
 
