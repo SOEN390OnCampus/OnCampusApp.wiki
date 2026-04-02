@@ -13,6 +13,7 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 - [US-3.4 - Generate directions to class from pop-up notification](#us-34-generate-directions-to-class-from-a-pop-up-notification)
 - [US-4.1 - Be able to locate rooms start or destination points in the Indoor maps for a specific Floor](#us-41-be-able-to-locate-rooms-start-or-destination-points-in-the-indoor-maps-for-a-specific-floor)
 - [US-4.2 - Show the shortest path directions from specific location to chosen location](#us-42-show-the-shortest-path-directions-from-specific-location-to-chosen-location)
+- [US-4.3 - Show the shortest path directions accessible directions for disabilities]
 - [US-4.4 - Highlight indoor points of interest (washrooms, water fountains, stairs, elevators)](#us-41-be-able-to-locate-rooms-start-or-destination-points-in-the-indoor-maps-for-a-specific-floor)
 - [US-4.5 - Be able to show directions between rooms in different floors](#us-45-be-able-to-show-directions-between-rooms-in-different-floors)
 - [US-4.6: Be able to show directions between rooms in different buildings](#us-46-be-able-to-show-directions-between-rooms-in-different-buildings)
