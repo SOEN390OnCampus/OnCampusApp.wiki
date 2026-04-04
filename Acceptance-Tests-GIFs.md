@@ -100,6 +100,13 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 
 https://github.com/user-attachments/assets/f2bd84f4-e584-4f92-96d8-2a17988dca4c
 
+
+## US-4.3: Show the shortest path directions from specific location to chosen location(Disability option enabled).
+- Description: User enable disability option in the setting. User selects start room. User selects destination room. User confirms. App calculates shortest path. Path is drawn on indoor map and outdoor map.
+
+![Uploading Screen_recording_20260402_211250-ezgif.com-video-to-gif-converter.gif…]()
+
+
 ## US-4.5: Be able to show directions between rooms in different floors
 - Description: User selects room on Floor 2 and 5. App calculates path. Elevator/stairs are indicated. Route displays full multi-floor path.
 
