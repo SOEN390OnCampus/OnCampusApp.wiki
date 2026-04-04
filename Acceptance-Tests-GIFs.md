@@ -17,6 +17,8 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 - [US-4.4 - Highlight indoor points of interest (washrooms, water fountains, stairs, elevators)](#us-41-be-able-to-locate-rooms-start-or-destination-points-in-the-indoor-maps-for-a-specific-floor)
 - [US-4.5 - Be able to show directions between rooms in different floors](#us-45-be-able-to-show-directions-between-rooms-in-different-floors)
 - [US-4.6: Be able to show directions between rooms in different buildings](#us-46-be-able-to-show-directions-between-rooms-in-different-buildings)
+- [US-5.1 - Show the nearest X outdoor points of interest](#us-51-show-the-nearest-x-outdoor-points-of-interest)
+- [US-5.2 - Directions to selected outdoor POI](#us-52-directions-to-selected-outdoor-poi)
 
 ## US-1.3: (Campus Switching)
 - Description: Verifies that the campus toggle button correctly updates its text and moves the map camera between SGW and Loyola coordinates.
@@ -100,7 +102,6 @@ This page presents end-to-end tests for each user story, showcased as GIFs and l
 
 https://github.com/user-attachments/assets/f2bd84f4-e584-4f92-96d8-2a17988dca4c
 
-
 ## US-4.3: Show the shortest path directions from specific location to chosen location(Disability option enabled).
 - Description: User enable disability option in the setting. User selects start room. User selects destination room. User confirms. App calculates shortest path. Path is drawn on indoor map and outdoor map.
 
@@ -116,6 +117,16 @@ https://github.com/user-attachments/assets/8065869e-97ff-4817-b7c0-2926709b9c31
 - Description: User selects a room in Hall building as a starting point and then a room in LB building as a arriving point. App calculates path. Elevator/stairs are indicated. Route displays full cross-building path.
 
 ![ezgif-7a3ecf75c20b4102](https://github.com/user-attachments/assets/191f7800-7da5-4b0a-9c80-d916256fdee8)
+
+## US-5.1: Show the nearest X outdoor points of interest
+- Description: User selects a button on the main screen to display points of interest around campus based on categories (Restaurants, Bookstores and Shopping).
+
+## US-5.2: Directions to selected outdoor POI
+- Description: User selects a point of interest and generates directions to it based on their current location.
+
+Same AT GIF for US 5.1 and 5.2:
+
+![ezgif com-resize](https://github.com/user-attachments/assets/60aaf9ee-a498-48b4-be1a-544bfcc60e3c)
 
 
 
