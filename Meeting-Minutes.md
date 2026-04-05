@@ -130,7 +130,7 @@ The team reviewed the different stories to be implemented for sprint 3, conducte
 | :--- | :--- |
 | **Mockups:** Create Mockups for 3.1 to 3.4 | Aninnda, Aymen, Jeremie |
 | **Test Report:** Update the testing section | Aninnda |
-| **Retrospective:**Summarize the feedback and action items to improve process from discord and include in wiki for sprint 3 | Aymen |
+| **Retrospective:** Summarize the feedback and action items to improve process from discord and include in wiki for sprint 3 | Aymen |
 | **Refactoring Report:** Finish section 9 for the refactoring report. | Ariel |
 | **Burndown chart:** Follow the important course material for sprint 3| Youssef |
 | **Architecture:** Discuss about some potential design patterns and include in wiki update section with the code snippet | Mehrad |
@@ -138,7 +138,7 @@ The team reviewed the different stories to be implemented for sprint 3, conducte
 | **Code Review:** Perform code review | Jeremie & Curtis |
 | **Usability Testing:** Investigate how to conduct usability testing and create the required infrastructure. | Huy |
 | **Manual Testing:** Perform the manual testing via interacting with the app and click buttons, enter text, verify the results. | Jidapa & Parsa |
-| ** Pilot Usability Testing:** Test and collect feedback for UX improvement. | Everyone |
+| **Pilot Usability Testing:** Test and collect feedback for UX improvement. | Everyone |
 
 
 
