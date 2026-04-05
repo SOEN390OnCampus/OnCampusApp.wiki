@@ -70,7 +70,72 @@ The team reviewed the different stories to be implemented for sprint 2, conducte
 
 
 ### Next Meeting
-* **Date:** Friday, February 13, 2026
+* **Date:** Tuesday, February 3, 2026
+* **Time:** 3:30-5:00 PM
+* **Location:** Online (Discord)
+
+---
+
+
+## Meeting #3: 
+**Date:** Tuesday, February 3, 2026  
+**Time:** 4:00 PM  
+**Location:** Online (Discord)
+
+### Goal
+** Release 1 Discussion**
+
+### Attendance
+**Present Members (11):** Aninnda Kumar Datta, Mehrad Mostaan, Aymen Mefti, Jeremie Guerchon, Parsa Darbani, Curtis Moxebo, Jidapa Laopikanon, Nesrine Larbi, Ariel Kegeles, Minh Huy Tran, Youssef Marzouk
+
+### Agenda & Objectives
+* Review of the product owner's comments.
+* Overview of Sprint 2 (Release 1) requirements.
+* Discuss the presentation for Release 1.
+
+### Discussion & Task Assignments
+The team reviewed and discussed different aspects of Release 1 presentation and an overall review of tasks done for Sprint2:
+
+
+### Next Meeting
+* **Date:** Tuesday, February 10, 2026
+* **Time:** 5:00-7:00 PM
+* **Location:** Online (Discord)
+
+---
+
+
+## Meeting #4: 
+**Date:** Tuesday, February 10, 2026  
+**Time:** 5:00 PM  
+**Location:** Online (Discord)
+
+### Goal
+**Review and discuss the feedback regarding Release 1/Sprint 3 Poker Planning And Task Allocation**
+
+### Attendance
+**Present Members (11):** Aninnda Kumar Datta, Mehrad Mostaan, Aymen Mefti, Jeremie Guerchon, Parsa Darbani, Curtis Moxebo, Jidapa Laopikanon, Nesrine Larbi, Ariel Kegeles, Minh Huy Tran, Youssef Marzouk
+
+### Agenda & Objectives
+* Review of the feedback regarding Release 1(sprint 1 and 2) and discuss improvement for next Release.
+* Review of the product owner's comments.
+* Overview of Sprint 3 (Release 2) requirements.
+* Sprint 3 poker planning and task assignation.
+
+### Discussion & Task Assignments
+The team reviewed the different stories to be implemented for sprint 3, conducted a poker planning in order to assign story points to each story and equally assign the stories as follows:
+
+| User Stories | Story Points | Assigned Members |
+| :--- | :--- | :--- |
+| [US-1.1](https://github.com/SOEN390OnCampus/OnCampusApp/issues/2) | 3 | Jeremie |
+| [US-1.2](https://github.com/SOEN390OnCampus/OnCampusApp/issues/3) | 5 | Aninnda & Aymen |
+| [US-1.3](https://github.com/SOEN390OnCampus/OnCampusApp/issues/4) | 2 | Curtis & Parsa |
+| [US-1.4](https://github.com/SOEN390OnCampus/OnCampusApp/issues/5) | 5 | Ariel & Jidapa |
+| [US-1.5](https://github.com/SOEN390OnCampus/OnCampusApp/issues/7) | 6 | Huy. Nesrine, Mehrad |
+
+
+### Next Meeting
+* **Date:** Tuesday, February 3, 2026
 * **Time:** 3:30-5:00 PM
 * **Location:** Online (Discord)
 
