@@ -161,7 +161,7 @@ The team reviewed the different stories to be implemented for sprint 3, conducte
 
 
 
-## Meeting #4: 
+## Meeting #5: 
 **Date:** Tuesday, February 17, 2026  
 **Time:** 5:00 PM  
 **Location:** Online (Discord)
