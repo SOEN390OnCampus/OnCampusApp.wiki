@@ -242,3 +242,66 @@ The team reviewed feedbacks given by the product owners, team discussed and made
 * **Date:** Tuesday, March 10, 2026
 * **Time:** 5:00-6:00 PM
 * **Location:** Online (Discord)
+
+---
+
+
+
+## Meeting #7: 
+**Date:** Tuesday, March 10, 2026  
+**Time:** 5:00 PM  
+**Location:** Online (Discord)
+
+### Goal
+**Review and discuss Release 3 pre-presentation/Sprint 5 and 6**
+
+### Attendance
+**Present Members (11):** Aninnda Kumar Datta, Mehrad Mostaan, Aymen Mefti, Jeremie Guerchon, Parsa Darbani, Curtis Moxebo, Jidapa Laopikanon, Nesrine Larbi, Ariel Kegeles, Minh Huy Tran, Youssef Marzouk
+
+### Agenda & Objectives
+* Review of the product owner's comments.
+* Overview of Sprint 5 (Release 3) requirements.
+* Discuss existing issues and address them.
+
+
+
+### Discussion & Task Assignments
+The team reviewed feedbacks given by the product owners, team discussed and made planning for release 2 presentation after march break. No meeting was scheduled for Spring break.
+
+
+
+| Task Description | Assigned Members |
+| :--- | :--- |
+| **Level mockups:** Level mockups and update sigma, fix CI and Sonar Link | Anninda |
+| **Burndown chart:** Follow the important course material for sprint 5 and 6| Youssef |
+| **Document Retro:** Include a screenshot of every retro on GitHub | Aymen |
+| **Bug report:** Upload 3 bug links for sprint 4| Ariel |
+| **Report Meeting Minutes:** Report and document all meeting minutes | Mehrad |
+| **Review Software Architecture:** Review Design patterns implemented | Mehrad |
+| **Usability Testing:** Recruit users for usability testing | Nesrine, Jidapa, Huy |
+| **Code Quality:** Code Quality and Security Report | Parsa |
+| **Refactoring:** Proceed with refactoring | Everyone |
+| **PR reviews:** Review PR | Everyone |
+
+
+
+
+
+
+| User Stories | Story Points | Assigned Members |
+| :--- | :--- | :--- |
+| [US-3.4](https://github.com/SOEN390OnCampus/OnCampusApp/issues/18)| 4 | Jidapa |
+| [US-4.1](https://github.com/SOEN390OnCampus/OnCampusApp/issues/24)| 8 | Aymen, Youssef, Huy |
+| [US-4.2](https://github.com/SOEN390OnCampus/OnCampusApp/issues/25)| 8 | Ariel, Nesrine, Aninda |
+| [US-4.3](https://github.com/SOEN390OnCampus/OnCampusApp/issues/26)| 8 | Mehrad, Parsa |
+| [US-4.4](https://github.com/SOEN390OnCampus/OnCampusApp/issues/27)| 8 | Aymen, Youssef, Huy |
+| [US-4.5](https://github.com/SOEN390OnCampus/OnCampusApp/issues/28)| 8 | Ariel, Nesrine, Aninnda |
+| [US-4.6](https://github.com/SOEN390OnCampus/OnCampusApp/issues/32)| 8 | Curtis, Jeremie, Jdiapa |
+| [US-5.1](https://github.com/SOEN390OnCampus/OnCampusApp/issues/30)| 4 | Ariel, Nesrine, Aninnda |
+| [US-5.2](https://github.com/SOEN390OnCampus/OnCampusApp/issues/31)| 4 | Curtis, Jeremie, Aninnda |
+
+
+### Next Meeting
+* **Date:** Tuesday, March 24, 2026
+* **Time:** 5:00-6:00 PM
+* **Location:** Online (Discord)
