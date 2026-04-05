@@ -127,16 +127,16 @@ The team reviewed the different stories to be implemented for sprint 3, conducte
 
 | User Stories | Story Points | Assigned Members |
 | :--- | :--- | :--- |
-| [US-1.1](https://github.com/SOEN390OnCampus/OnCampusApp/issues/2) | 3 | Jeremie |
-| [US-1.2](https://github.com/SOEN390OnCampus/OnCampusApp/issues/3) | 5 | Aninnda & Aymen |
-| [US-1.3](https://github.com/SOEN390OnCampus/OnCampusApp/issues/4) | 2 | Curtis & Parsa |
-| [US-1.4](https://github.com/SOEN390OnCampus/OnCampusApp/issues/5) | 5 | Ariel & Jidapa |
-| [US-1.5](https://github.com/SOEN390OnCampus/OnCampusApp/issues/7) | 6 | Huy. Nesrine, Mehrad |
-
+| [US-2.1](https://github.com/SOEN390OnCampus/OnCampusApp/issues/9) | 5 | Curtis & Aninnada |
+| [US-2.2](https://github.com/SOEN390OnCampus/OnCampusApp/issues/10)| 2 | Ariel |
+| [US-2.3](https://github.com/SOEN390OnCampus/OnCampusApp/issues/11)| 4 | Aymen & Jidapa |
+| [US-2.4](https://github.com/SOEN390OnCampus/OnCampusApp/issues/12)| 4 | Aymen & Jidapa |
+| [US-2.5](https://github.com/SOEN390OnCampus/OnCampusApp/issues/15)| 6 | Huy, Jeremie, Youssef |
+| [US-2.6](https://github.com/SOEN390OnCampus/OnCampusApp/issues/44)| 6 | Mehrad, Nesrine, Parsa |
 
 ### Next Meeting
-* **Date:** Tuesday, February 3, 2026
-* **Time:** 3:30-5:00 PM
+* **Date:** Tuesday, February 17, 2026
+* **Time:** 4:00-6:00 PM
 * **Location:** Online (Discord)
 
 ---
