@@ -208,3 +208,37 @@ The team reviewed the different stories to be implemented for sprint 4, conducte
 * **Date:** Tuesday, February 24, 2026
 * **Time:** 4:00-6:00 PM
 * **Location:** Online (Discord)
+
+
+---
+
+
+
+## Meeting #6: 
+**Date:** Tuesday, February 24, 2026  
+**Time:** 5:00 PM  
+**Location:** Online (Discord)
+
+### Goal
+**Review and discuss Release 2 pre-presentation/Sprint 3-4**
+
+### Attendance
+**Present Members (11):** Aninnda Kumar Datta, Mehrad Mostaan, Aymen Mefti, Jeremie Guerchon, Parsa Darbani, Curtis Moxebo, Jidapa Laopikanon, Nesrine Larbi, Ariel Kegeles, Minh Huy Tran, Youssef Marzouk
+
+### Agenda & Objectives
+* Review of the product owner's comments.
+* Overview of Sprint 3-4 (Release 2) requirements.
+* Discuss existing issues and address them.
+
+
+
+### Discussion & Task Assignments
+The team reviewed feedbacks given by the product owners, team discussed and made planning for release 2 presentation after march break. No meeting was scheduled for Spring break.
+
+
+
+
+### Next Meeting
+* **Date:** Tuesday, March 10, 2026
+* **Time:** 5:00-6:00 PM
+* **Location:** Online (Discord)
