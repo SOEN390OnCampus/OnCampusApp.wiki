@@ -158,3 +158,53 @@ The team reviewed the different stories to be implemented for sprint 3, conducte
 * **Location:** Online (Discord)
 
 ---
+
+
+
+## Meeting #4: 
+**Date:** Tuesday, February 17, 2026  
+**Time:** 5:00 PM  
+**Location:** Online (Discord)
+
+### Goal
+**Review and discuss Release 2/Sprint 4 Poker Planning And Task Allocation**
+
+### Attendance
+**Present Members (11):** Aninnda Kumar Datta, Mehrad Mostaan, Aymen Mefti, Jeremie Guerchon, Parsa Darbani, Curtis Moxebo, Jidapa Laopikanon, Nesrine Larbi, Ariel Kegeles, Minh Huy Tran, Youssef Marzouk
+
+### Agenda & Objectives
+* Review of the product owner's comments.
+* Overview of Sprint 4 (Release 2) requirements.
+* Sprint 4 poker planning and task assignation.
+
+
+### Discussion & Task Assignments
+The team reviewed the different stories to be implemented for sprint 4, conducted a poker planning in order to assign story points to each story and equally assign the stories as follows:
+
+| Task Description | Assigned Members |
+| :--- | :--- |
+| **Fix User Stories:** Plan sprint 5 make sure it flows smooth after sprint 4 | Huy & Youssef |
+| **Retrospective:** Summarize the feedback and action items to improve process from discord and include in wiki for sprint 4 | Aymen |
+| **Upload coverage:** Upload coverage for sprint 4 and update testing tools| Anninda |
+| **Burndown chart:** Follow the important course material for sprint 4| Youssef |
+| **Bug report:** Upload 3 bug links for sprint 4| Ariel |
+| **Architecture:** Perform extensive research on potential design patterns implemented in the code | Mehrad |
+| **Review:** Add more links to most reviewed PRs for release 2| Jeremie |
+| **Usability Testing:** Recruit users for usability testing | Nesrine & Jidapa |
+| **Code Quality:** Code Quality and Security Report | Parsa |
+
+
+
+| User Stories | Story Points | Assigned Members |
+| :--- | :--- | :--- |
+| [US-3.1](https://github.com/SOEN390OnCampus/OnCampusApp/issues/14)| 7 | Ariel, Youssef, Nesrine |
+| [US-3.2](https://github.com/SOEN390OnCampus/OnCampusApp/issues/16)| 7 | Curtis, Anninda, Aymen |
+| [US-3.3](https://github.com/SOEN390OnCampus/OnCampusApp/issues/17)| 7 | Curtis, Anninda, Aymen |
+| [US-3.4](https://github.com/SOEN390OnCampus/OnCampusApp/issues/18)| 4 | Jidapa |
+| [US-2.6](https://github.com/SOEN390OnCampus/OnCampusApp/issues/44)| 6 | Mehrad, Parsa |
+
+
+### Next Meeting
+* **Date:** Tuesday, February 24, 2026
+* **Time:** 4:00-6:00 PM
+* **Location:** Online (Discord)
