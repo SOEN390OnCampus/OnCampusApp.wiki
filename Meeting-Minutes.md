@@ -83,7 +83,7 @@ The team reviewed the different stories to be implemented for sprint 2, conducte
 **Location:** Online (Discord)
 
 ### Goal
-** Release 1 Discussion**
+**Release 1 Discussion**
 
 ### Attendance
 **Present Members (11):** Aninnda Kumar Datta, Mehrad Mostaan, Aymen Mefti, Jeremie Guerchon, Parsa Darbani, Curtis Moxebo, Jidapa Laopikanon, Nesrine Larbi, Ariel Kegeles, Minh Huy Tran, Youssef Marzouk
